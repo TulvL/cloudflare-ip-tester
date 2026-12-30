@@ -1,0 +1,5 @@
+# Local Tabulator distribution, required by the deployed site.
+/tabulator/
+
+# Temporary Baidu site verification files.
+/baidu_verify*.html
